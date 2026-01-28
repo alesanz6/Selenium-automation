@@ -1,0 +1,19 @@
+# Compilados y temporales
+target/
+*.class
+
+# Archivos de IDE
+.vscode/
+.idea/
+*.iml
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
+
+# ChromeDriver (no subir el ejecutable)
+chromedriver.exe
+chromedriver
+
+# Logs
+*.log
